@@ -4,6 +4,9 @@ Welcome to the mytheme wiki!
 mythemeを作成するにあたって、参考にしたサイトなどを記載します。
 
 ## 参考にしたサイト
+### WordPressテーマ開発の基礎
+基礎的な部分は以下を参考にしました。
+
 WORDPRESS Codex日本語版<br>
 https://wpdocs.osdn.jp/Main_Page
 
@@ -26,6 +29,8 @@ http://crea.tokyo/install_wp_media_into_front/
 https://plusers.net/wordpress_search
 
 ### ヘッダーの実装
+ナビゲーションバーはliタグやaタグに適切なクラスを設定する必要があるのですが、ナビゲーションバーを表示するWordPressの標準メソッドにはその機能がないので詰まりました。以下の記事を見て何とか解決したので、参考になったらと思います。
+
 ナビバーの実装<br>
 https://getbootstrap.jp/docs/4.2/components/navbar/
 
