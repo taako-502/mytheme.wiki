@@ -3,8 +3,8 @@ Welcome to the mytheme wiki!
 ## はじめに
 mythemeを作成するにあたって、参考にしたサイトなどを記載します。
 
-## 参考になったサイト
-WORDPRESS Codex日本語版
+## 参考にしたサイト
+### WORDPRESS Codex日本語版
 https://wpdocs.osdn.jp/Main_Page
 
 【テーマ自作】WordPress オリジナルテーマの作り方と基本
