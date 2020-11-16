@@ -4,7 +4,9 @@ ESNext記法で実装しています。
 
 ### 環境構築
 
-- create-block@カンタン<br>
+- create-block@推奨
+  ⇒[@wordpress/create-block](https://ja.wordpress.org/team/handbook/block-editor/packages/packages-create-block/)
+- create-guten-block@カンタン<br>
   ⇒[Windowsにブロックエディター（Gutenberg）開発環境を構築する方法](https://nelog.jp/gutenberg-development-environment)
 - wp-scripts@自由度が高い
 
