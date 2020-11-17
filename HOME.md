@@ -4,6 +4,7 @@
 https://www.mytheme.taako-biz.com/
 
 ## もくじ
+- [SEO関連](https://github.com/taako-502/mytheme/wiki/SEO%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 - [ブロックエディタについて](https://github.com/taako-502/mytheme/wiki/Gutenberg%EF%BC%88%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E3%82%A8%E3%83%87%E3%82%A3%E3%82%BF%EF%BC%89%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
 ## カスタマイズについて
@@ -109,23 +110,6 @@ define('WP_DEBUG',true);
 ### リリース方法
 テーマのアップデート方法<br>
 https://nobuntu.jp/wordpress-add-theme-update-checker/
-
-## 開発環境
-### エディタ
-- [Atom](https://atom.io/)
-
-### WordPress
-- [Local](https://local.getflywheel.com/)
-
-### WordPressの開発用プラグイン
-- [[WordPress]SCSSをコンパイルするプラグイン「WP-SCSS」の使い方](https://qiita.com/super-mana-chan/items/42b207ad2e216ac6a638)
-  - WP-SCSSの設定
-    - SCSS Location: /scss/
-    - CSS Location: /css/
-    - Compiling Mode: Compressed
-    - Source Map Mode: none
-    - Error Display: Show in Header
-    - Enqueue Stylesheets: チェックを入れない
 
 <hr>
 
