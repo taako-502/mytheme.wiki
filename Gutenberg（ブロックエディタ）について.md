@@ -17,3 +17,4 @@ ESNext記法で実装しています。
 よく使う[コンポーネント](https://github.com/WordPress/gutenberg/tree/master/packages/block-editor/src/components)についてです。
 - [rich-text](https://github.com/WordPress/gutenberg/blob/master/packages/block-editor/src/components/rich-text/README.md)
 - [inspector-controls](https://github.com/WordPress/gutenberg/tree/master/packages/block-editor/src/components/inspector-controls)
+- [color-palette](https://github.com/WordPress/gutenberg/tree/master/packages/components/src/color-palette)
