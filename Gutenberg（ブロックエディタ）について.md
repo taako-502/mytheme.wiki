@@ -13,6 +13,19 @@ ESNext記法で実装しています。
 解説はこの記事がわかりやすかったです。<br>
 ⇒[WordPress Gutenberg ブロック開発の環境構築](https://www.webdesignleaves.com/pr/wp/wp_block_dev_env.html)
 
+### コマンド
+create-blockインストール後は、下記の手順でコンパイルすること。
+
+1. コマンドプロンプトを開く。
+2. ブロックエディタ開発用プラグインがあるディレクトリまで移動する。
+  ```
+  cd C:\Users\takao\Local Sites\test\app\public\wp-content\themes\mytheme\block
+  ```
+3. npmを開始する。
+  ```
+  npm start
+  ```
+
 ### よくつかうコンポーネント
 よく使う[コンポーネント](https://github.com/WordPress/gutenberg/tree/master/packages/block-editor/src/components)についてです。
 - [rich-text](https://github.com/WordPress/gutenberg/blob/master/packages/block-editor/src/components/rich-text/README.md)
