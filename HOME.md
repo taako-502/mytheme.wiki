@@ -1,11 +1,12 @@
 ![MY THEME](https://user-images.githubusercontent.com/36348377/90158553-185b7280-ddca-11ea-827a-1b8d4d2f20dc.jpg)
 
+# mytheme
+本テーマのコンセプトです。
+- SEO対策済
+- モバイルフレンドリー
+
 ## デモサイト
 https://www.mytheme.taako-biz.com/
-
-## カスタマイズについて
-ナビバーのおすすめ色
-- #1e73be
 
 ## リポジトリ
 テーマとブロックエディタのリポジトリについて。
@@ -33,6 +34,7 @@ https://www.mytheme.taako-biz.com/
   http://crea.tokyo/install_wp_media_into_front/
 - 検索フォームの変更<br>
   https://plusers.net/wordpress_search
+- [WordPressにメールフォームを自力で実装する](http://wordpress.ad5.jp/column/develop-mailform-for-wordpress/)
 
 ### ヘッダーの実装
 ナビゲーションバーはliタグやaタグに適切なクラスを設定する必要があるのですが、ナビゲーションバーを表示するWordPressの標準メソッドにはその機能がないので詰まりました。以下の記事を見て何とか解決したので、参考になったらと思います。
@@ -64,48 +66,27 @@ https://www.mytheme.taako-biz.com/
   - [CSSのコピペだけ！おしゃれな見出しのデザイン例まとめ68選](https://saruwakakun.com/html-css/reference/h-design)
   - [コピペで使えるリストデザイン34選：CSSで箇条書きをおしゃれに](https://saruwakakun.com/html-css/reference/ul-ol-li-design)
   - [CSSで作る！魅力的な引用デザインのサンプル30（blockquote）](https://saruwakakun.com/html-css/reference/blockquote)
+  - [コピペでできる！CSSとhtmlだけのシンプルなタブ切り替え2種](https://copypet.jp/1027/)
 - SCSSについて
   - [https://qiita.com/one-a/items/2758511326c09200fded](https://qiita.com/one-a/items/2758511326c09200fded)
+
+### SEOについて
+#### 構造化マークアップ
+- 記事の情報を構造化<br>
+  [WordPress 構造化データを動的に出力する方法](https://hirashimatakumi.com/blog/3192.html)
+- パンくずリストの参考にした記事<br>
+  ⇒[WordPressで構造化データ用のパンくずを生成する](https://gimmicklog.com/wordpress/810/)
+
+### AMPについて
+- [AMP（公式）](https://amp.dev/ja/)
+- [【WordPress】プラグインなしでAMP対応！プログラム書けなくてもできた。](https://gk2.jp/amppage-support-without-plug-in-i-could-do-it-without-writing-program/)
+- [AMP ページにアナリティクスを追加する](https://developers.google.com/analytics/devguides/collection/amp-analytics/?hl=ja)
 
 ### コメントルール
 [【PhpDoc】コメントの書き方のまとめ](https://blog.flavacube.com/2010/04/%E3%80%90phpdoc%E3%80%91%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AE%E6%9B%B8%E3%81%8D%E6%96%B9%E3%81%AE%E3%81%BE%E3%81%A8%E3%82%81/)
 
-## テストについて
-自動テストツールを使用し、テストを行う。<br>
-参考文献:
-- [WordPressのテーマ開発におけるテストツールまとめ【2020年度／随時更新】](https://taako-biz.com/wp-test-tool/)
-- [WordPress公式のテーマに承認されるために通すべきテスト](https://haniwaman.com/wp-theme-test/#Theme_Unit_Test)
-
-### デバッグモード
-wp-config.phpに下記のような設定を行い、エラーが発生しないこと。
-```
-define('WP_DEBUG',true);
-```
-
-### テスト用プラグイン
-[THeme Check](https://ja.wordpress.org/plugins/theme-check/)をインストールし、エラーが発生しないことを確認すること。
-
-### 構文チェック
-- HTMLの構文チェック<br>[Markup Validation Service](http://validator.w3.org/)
-- CSSの構文チェック<br>[CSS Validation Service](http://jigsaw.w3.org/css-validator/)
-- JavaScriptのエラーチェック　⇒　ブラウザの開発者モードなど
-
-### 構造化マークアップ
-- [リッチリザルトテスト](https://search.google.com/test/rich-results)
-- [構造化データのテスト](https://search.google.com/structured-data/testing-tool/u/0/)
-
-### OGP
-- twitter<br>
-  [Twitterカードの確認](https://cards-dev.twitter.com/validator)
-- facebook<br>
-  [FACEBOOK DEVELOPERS シェアデバッガー](https://developers.facebook.com/tools/debug/)
-
-### AMP
-- [AMPテスト](https://search.google.com/test/amp?hl=ja)
-
-### リリース方法
-テーマのアップデート方法<br>
-https://nobuntu.jp/wordpress-add-theme-update-checker/
+## テーマのリリースについて
+PUC([plugin-update-checker](https://github.com/YahnisElsts/plugin-update-checker))を使用して、プラグインの自動更新を行う。
 
 <hr>
 
