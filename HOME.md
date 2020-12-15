@@ -75,11 +75,3 @@ https://www.mytheme.taako-biz.com/
 
 ## テーマのリリースについて
 PUC([plugin-update-checker](https://github.com/YahnisElsts/plugin-update-checker))を使用して、プラグインの自動更新を行う。
-
-<hr>
-
-## twitter
-https://twitter.com/taakobiz
-
-## TAAKOのブログ
-https://taako-biz.com/
