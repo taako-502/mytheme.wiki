@@ -1,7 +1,3 @@
-## Gutenbergの開発について
-MY THEMEのブロックエディタのリポジトリは[mytheme-block](https://github.com/taako-502/mytheme-block)です。<br>
-ESNext記法で実装しています。
-
 ### 環境構築
 環境構築の方法はいくつかあるようです。
 - [wp-scripts](https://www.npmjs.com/package/@wordpress/scripts)@自由度が高い
