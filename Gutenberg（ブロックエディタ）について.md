@@ -29,7 +29,7 @@ create-blockインストール後は、下記の手順でコンパイルする�
 npm install @wordpress/scripts --save-dev
 ```
 
-### エラーハンドリング
+### トラブルシューティング
 #### No Xcode or CLT version detected!
 以下のエラーが発生した場合。
 ```
