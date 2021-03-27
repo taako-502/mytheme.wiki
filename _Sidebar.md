@@ -7,7 +7,8 @@ https://www.mytheme.taako-biz.com/
 2. [環境構築](https://github.com/taako-502/mytheme/wiki/%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)
     1. [WordPressについて（@wordpress/wp-env）](https://github.com/taako-502/mytheme/wiki/@wordpress-env)
     2. [Gutenbergについて（@wordpress/scripts）](https://github.com/taako-502/mytheme/wiki/Gutenberg%EF%BC%88%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E3%82%A8%E3%83%87%E3%82%A3%E3%82%BF%EF%BC%89%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
-3. [ルール](https://github.com/taako-502/mytheme/wiki/%E3%82%B3%E3%83%9F%E3%83%83%E3%83%88%E3%83%AB%E3%83%BC%E3%83%AB)
+3. ルール
+    1. [コミットルール](https://github.com/taako-502/mytheme/wiki/%E3%82%B3%E3%83%9F%E3%83%83%E3%83%88%E3%83%AB%E3%83%BC%E3%83%AB)
 4. [動作検証方法](https://github.com/taako-502/mytheme/wiki/%E3%83%86%E3%82%B9%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
 <hr>
