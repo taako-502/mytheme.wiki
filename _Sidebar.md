@@ -4,6 +4,7 @@ https://www.mytheme.taako-biz.com/
 ## もくじ
 1. [HOME](https://github.com/taako-502/mytheme/wiki)
     1. [SEOについて](https://github.com/taako-502/mytheme/wiki/SEO%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+    2. [Gutenbergについて（開発編）](https://github.com/taako-502/mytheme/wiki/Gutenberg%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BC%88%E9%96%8B%E7%99%BA%E7%B7%A8%EF%BC%89)
 2. [環境構築](https://github.com/taako-502/mytheme/wiki/%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)
     1. [WordPressについて（@wordpress/wp-env）](https://github.com/taako-502/mytheme/wiki/WordPress%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BC%88@wordpress-wp-env%EF%BC%89)
     2. [Gutenbergについて（@wordpress/scripts）](https://github.com/taako-502/mytheme/wiki/Gutenberg%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BC%88@wordpress-scripts%EF%BC%89)
