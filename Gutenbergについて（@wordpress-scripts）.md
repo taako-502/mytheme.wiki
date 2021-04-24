@@ -22,6 +22,12 @@ create-blockインストール後は、下記の手順でコンパイルする�
   npm start
   ```
 
+### 最新バージョンにアップデートする方法
+以下のコマンドを入力すること
+```
+npm -g i @wordpress/env
+```
+
 ### [wp-scripts](https://www.npmjs.com/package/@wordpress/scripts)インストール方法
 本テーマをPullした後、`mytheme/block`ディレクトリに移動し、[wp-scripts](https://www.npmjs.com/package/@wordpress/scripts)をインストールすること。<br>
 インストールのコマンドは以下。
